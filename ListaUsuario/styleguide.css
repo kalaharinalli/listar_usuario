@@ -1,0 +1,44 @@
+:root {
+  --purewhite: rgba(255, 255, 255, 1);
+  --dark-gray: rgba(35, 35, 33, 1);
+  --copy-button-font-family: "Inter", Helvetica;
+  --copy-button-font-weight: 500;
+  --copy-button-font-size: 14px;
+  --copy-button-letter-spacing: 0.25px;
+  --copy-button-line-height: normal;
+  --copy-button-font-style: normal;
+  --colors-miscellaneous-tab-bar-selection: var(--colors-colors-blue);
+  --colors-colors-blue: rgba(0, 136, 255, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-colors-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-colors-mode="light"] {
+  --colors-miscellaneous-tab-bar-selection: var(--colors-colors-blue);
+  --colors-colors-blue: rgba(0, 136, 255, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-miscellaneous-tab-bar-selection: rgba(255, 255, 255, 1);
+  --colors-colors-blue: rgba(0, 145, 255, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-miscellaneous-tab-bar-selection: var(--colors-colors-blue);
+  --colors-colors-blue: rgba(30, 110, 244, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-miscellaneous-tab-bar-selection: rgba(255, 255, 255, 1);
+  --colors-colors-blue: rgba(92, 184, 255, 1);
+}
